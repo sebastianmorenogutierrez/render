@@ -1,0 +1,6 @@
+{
+  "require": {
+    "mongodb/mongodb": "^1.14",
+    "php": ">=7.4"
+  }
+}
